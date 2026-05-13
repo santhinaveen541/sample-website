@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yoga Store</title>
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background-color: #fdf6ee;
+        }
+
+        /* HEADER */
+
+        .header{
+            background-color: #6fcf97;
+            padding: 18px 40px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo{
+            color: white;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .navbar{
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .navbar li a{
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .navbar li a:hover{
+            color: black;
+        }
+
+        /* HERO SECTION */
+
+        .hero{
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .hero h1{
+            font-size: 45px;
+            color: #333;
+        }
+
+        .hero p{
+            margin-top: 10px;
+            color: gray;
+            font-size: 18px;
+        }
+
+        /* CARD SECTION */
+
+        .card-container{
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+
+            padding: 30px;
+        }
+
+        .card{
+            background-color: white;
+            width: 220px;
+
+            border-radius: 15px;
+            padding: 20px;
+
+            text-align: center;
+
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+
+            transition: 0.3s;
+        }
+
+        .card:hover{
+            transform: translateY(-8px);
+        }
+
+        .card img{
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+        }
+
+        .card h2{
+            margin-top: 15px;
+            color: #333;
+            font-size: 22px;
+        }
+
+        .card p{
+            margin-top: 10px;
+            color: gray;
+            font-size: 15px;
+        }
+
+        .price{
+            margin-top: 10px;
+            font-size: 20px;
+            color: #6fcf97;
+            font-weight: bold;
+        }
+
+        .btn{
+            margin-top: 15px;
+            padding: 10px 20px;
+
+            border: none;
+            border-radius: 10px;
+
+            background-color: #6fcf97;
+            color: white;
+
+            cursor: pointer;
+
+            transition: 0.3s;
+        }
+
+        .btn:hover{
+            background-color: #57b87d;
+        }
+
+        /* FOOTER */
+
+        .footer{
+            background-color: #6fcf97;
+            color: white;
+
+            text-align: center;
+
+            padding: 18px;
+            margin-top: 40px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="logo">Yoga Store</div>
+
+        <ul class="navbar">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero">
+        <h1>Healthy Snacks For Fitness</h1>
+        <p>Buy tasty and healthy protein bars</p>
+    </section>
+
+    <!-- PRODUCT CARDS -->
+
+    <section class="card-container">
+
+        <div class="card">
+
+            <img src="shopping.webp" alt="Yoga Bar">
+
+            <h2>Yoga Bar</h2>
+
+            <p>26g High Protein Oats Dark Chocolate</p>
+
+            <div class="price">₹299</div>
+
+            <button class="btn">View</button>
+
+        </div>
+
+        <div class="card">
+
+            <img src="shopping.webp" alt="Yoga Bar">
+
+            <h2>Yoga Bar</h2>
+
+            <p>Healthy Dark Chocolate Snack</p>
+
+            <div class="price">₹349</div>
+
+            <button class="btn">View</button>
+
+        </div>
+
+        <div class="card">
+
+            <img src="shopping.webp" alt="Yoga Bar">
+
+            <h2>Yoga Bar</h2>
+
+            <p>Protein Packed Energy Bar</p>
+
+            <div class="price">₹399</div>
+
+            <button class="btn">View</button>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+        <p>© 2026 Yoga Store | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
